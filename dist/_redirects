@@ -1,0 +1,7 @@
+# europeanunion.pk — Cloudflare Pages redirects
+# Canonical URLs end with / (except /404.html). Strip .html from any /page.html.
+
+/*.html  /:splat/  301
+
+# 404 handler
+/*  /404.html  404
